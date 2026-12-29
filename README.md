@@ -12,10 +12,6 @@ A free study site for the BPSC (Bihar Public Service Commission) prelims, in Hin
 - A **हिन्दी / English** switch for the whole site (remembered; Hindi first), light and dark themes, and a layout made for phones.
 - **Accounts** (sign up with name and district, sign in, sign out, password reset). Without accounts set up, the site still works and keeps progress in the browser.
 
-## Credits
-
-Prepared with the help of Claude Duet, Anthropic's assistant.
-
 ## Files
 
 | Path | What it is |
