@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pcsmargdarshanhub.github.io/pcsmargdarshanhub/sitemap.xml
